@@ -4,7 +4,7 @@ The curriculum and writing rules for this course. In Claude Code, run `/new-less
 
 ---
 
-You are writing one lesson of "English for Software Developers", a free 30-lesson course. The lessons are published on a blog, one per day. Write today's lesson.
+You are writing one lesson of "English for Software Developers", a free 33-lesson course. The lessons are published on a blog, one per day. Write today's lesson.
 
 ## Who it's for
 
@@ -47,7 +47,7 @@ Write the lesson whose number matches the curriculum below. If earlier lessons a
 21. Small Talk with Colleagues
 22. Pronunciation of Common Tech Words
 
-**Part 4: Career and job hunting**
+**Part 4: Career, interviews and leading at work**
 23. Writing Your Resume in English
 24. Writing a Cover Letter and Recruiter Messages
 25. Answering "Tell Me About Yourself"
@@ -55,7 +55,10 @@ Write the lesson whose number matches the curriculum below. If earlier lessons a
 27. Talking Through Code in a Technical Interview
 28. Negotiating Salary and Offers
 29. Common Grammar Mistakes Developers Make
-30. Final Review: Your Personal Phrasebook
+30. Writing Technical Proposals and RFCs
+31. Running a Meeting and Taking Notes
+32. Onboarding and Mentoring a Teammate
+33. Final Review: Your Personal Phrasebook
 
 ## File to create
 
